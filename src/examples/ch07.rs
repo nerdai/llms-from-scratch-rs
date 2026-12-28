@@ -879,7 +879,7 @@ impl Example for EG13 {
         use anyhow::anyhow;
         use sysinfo::System;
 
-        let sys = System::new_all();
+        let sys = System::new_all()?;
         let mut ollama_processes = sys.processes_by_exact_name("ollama".as_ref());
         let _ = ollama_processes.next().ok_or(anyhow!(
             "Ollama not running. Launch ollama before proceeding."
