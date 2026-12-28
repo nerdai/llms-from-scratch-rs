@@ -42,7 +42,7 @@ in his book. Use the command below to download the data in a subfolder called
 
 ```sh
 mkdir -p 'data/'
-wget 'https://raw.githubusercontent.com/rabst/LLMs-from-scratch/main/ch02/01_main-chapter-code/the-verdict.txt' -O 'data/the-verdict.txt'
+wget 'https://raw.githubusercontent.com/rasbt/LLMs-from-scratch/main/ch02/01_main-chapter-code/the-verdict.txt' -O 'data/the-verdict.txt'
 ```
 
 ### Navigating the code
